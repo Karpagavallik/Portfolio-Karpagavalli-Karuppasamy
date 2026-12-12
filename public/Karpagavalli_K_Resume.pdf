@@ -1,0 +1,185 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 2895 >>
+stream
+BT
+/F2 18 Tf
+48 750 Td
+(KARPAGAVALLI K) Tj
+ET
+BT
+/F1 10.5 Tf
+48 731 Td
+(MSc Data Science Student | Aspiring Data Scientist) Tj
+ET
+BT
+/F1 9.5 Tf
+48 715 Td
+(karpagavallikcse@gmail.com | 6374355010 | linkedin.com/in/karpagavalli-karuppasamy-950b79284) Tj
+ET
+BT
+/F2 12 Tf
+48 686 Td
+(PROFILE) Tj
+ET
+BT
+/F1 9.5 Tf
+48 670 Td
+(Data Science postgraduate student at the University of Surrey with a Computer Science Engineering) Tj
+ET
+BT
+/F1 9.5 Tf
+48 656 Td
+(background. Interested in machine learning, predictive modelling, and turning complex datasets into actionable insights.) Tj
+ET
+BT
+/F2 12 Tf
+48 628 Td
+(EDUCATION) Tj
+ET
+BT
+/F1 10 Tf
+48 612 Td
+(- MSc Data Science | University of Surrey, United Kingdom) Tj
+ET
+BT
+/F1 10 Tf
+48 596 Td
+(- B.E. Computer Science Engineering | Sethu Institute of Technology | Nov 2021 - May 2025 | CGPA: 8.145) Tj
+ET
+BT
+/F2 12 Tf
+48 566 Td
+(PROJECTS) Tj
+ET
+BT
+/F2 10 Tf
+48 548 Td
+(1. GDP vs CO2 Emissions - Polynomial Regression Analysis \(December 2026\)) Tj
+ET
+BT
+/F1 9.5 Tf
+48 534 Td
+(   R Programming, Jupyter Notebook. Compared linear, quadratic, and cubic models on 60 observations \(80/20 split\).) Tj
+ET
+BT
+/F1 9.5 Tf
+48 520 Td
+(   Evaluated via MAE, MSE, RMSE, R2. Cubic model achieved test R2 of 0.92 \(~72% lower test RMSE vs linear\).) Tj
+ET
+BT
+/F2 10 Tf
+48 500 Td
+(2. Attention-Enhanced LSTM for Electric Vehicle Demand Prediction \(March 2025\)) Tj
+ET
+BT
+/F1 9.5 Tf
+48 486 Td
+(   Explored EV demand patterns influenced by economic trends, government policies, and consumer behaviour.) Tj
+ET
+BT
+/F2 10 Tf
+48 466 Td
+(3. Automatic Sprinkler in Plantation \(May 2024\)) Tj
+ET
+BT
+/F1 9.5 Tf
+48 452 Td
+(   Arduino IDE. Built a sensor-based system that monitors soil conditions and waters when soil becomes dry.) Tj
+ET
+BT
+/F2 12 Tf
+48 422 Td
+(SKILLS) Tj
+ET
+BT
+/F1 9.5 Tf
+48 405 Td
+(Python, R Programming, HTML, CSS, Jupyter Notebook, Microsoft Excel, Microsoft Word, Canva,) Tj
+ET
+BT
+/F1 9.5 Tf
+48 391 Td
+(Data Science, Machine Learning, Predictive Analytics, Data Analysis, Artificial Intelligence.) Tj
+ET
+BT
+/F2 12 Tf
+48 361 Td
+(TRAINING & INTERNSHIPS) Tj
+ET
+BT
+/F1 9.5 Tf
+48 344 Td
+(- Full Stack Development Workshop - Sethu Institute of Technology) Tj
+ET
+BT
+/F1 9.5 Tf
+48 330 Td
+(- AZ-900 Cloud Computing Internship - Trozen Robotics) Tj
+ET
+BT
+/F1 9.5 Tf
+48 316 Td
+(- IoT Internship - Sethu Institute of Technology) Tj
+ET
+BT
+/F1 9.5 Tf
+48 302 Td
+(- Web Development Internship - Besant Technologies) Tj
+ET
+BT
+/F1 9.5 Tf
+48 288 Td
+(- Industrial Visit - Vinsup Infotech, Tenkasi) Tj
+ET
+BT
+/F2 12 Tf
+48 258 Td
+(ACHIEVEMENTS) Tj
+ET
+BT
+/F1 9.5 Tf
+48 241 Td
+(- Second Prize, Presentation Competition - Velammal College of Engineering, Madurai) Tj
+ET
+BT
+/F1 9.5 Tf
+48 227 Td
+(- Paper Presentation Participation - Sri Sai Ram College of Engineering, Chennai) Tj
+ET
+BT
+/F1 9.5 Tf
+48 213 Td
+(- Participant, International Conference - Sethu Institute of Technology) Tj
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3343
+%%EOF
